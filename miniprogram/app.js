@@ -1,12 +1,12 @@
 // app.js
 App({
   globalData: {
-    supabaseUrl: 'https://anozkmbrewezcjsoikjg.supabase.co',
-    supabaseAnonKey: 'sb_publishable_XsqoqafxhGlyh6Uev6pVIg_B58mv7sz',
+    supabaseUrl: '',
+    supabaseAnonKey: '',
     // 微信云托管配置
-    cloudEnvId: 'prod-d5gvzjw7fa35da984',
-    cloudServiceName: 'express-h4bo',
-    cloudDomain: 'https://express-h4bo-293370-9-1464192941.sh.run.tcloudbase.com',
+    cloudEnvId: '',
+    cloudServiceName: '',
+    cloudDomain: '',
     userInfo: null,
     token: null,
     isLoggedIn: false
