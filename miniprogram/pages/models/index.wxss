@@ -1,0 +1,165 @@
+/* 页面基础背景 */
+page {
+  background-color: #FFFFFF;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 40rpx 20rpx;
+}
+
+/* 头部样式 */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40rpx;
+  margin-top: 20rpx;
+}
+
+.title {
+  font-size: 44rpx;
+  font-weight: 800;
+  color: #6a1b9a; /* 深紫色 */
+  background: -webkit-linear-gradient(45deg, #6a1b9a, #ab47bc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12rpx;
+  letter-spacing: 4rpx;
+}
+
+.subtitle {
+  font-size: 24rpx;
+  color: #9e9e9e;
+  letter-spacing: 2rpx;
+}
+
+/* 分类板块样式 */
+.category-section {
+  margin-bottom: 60rpx;
+}
+
+.category-section:last-child {
+  margin-bottom: 40rpx;
+}
+
+/* 各表格左上角大标题与与字宽相等的粗紫色下划线 */
+.category-header {
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20rpx;
+  padding-left: 8rpx;
+}
+
+.category-title-wrap {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.category-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #6a1b9a; /* 紫色 */
+  letter-spacing: 2rpx;
+}
+
+.category-title-line {
+  width: 100%; /* 下划线长度与标题字的长度完全一致 */
+  height: 6rpx; /* 比较粗的紫色横线 */
+  background: linear-gradient(90deg, #6a1b9a, #ab47bc);
+  border-radius: 4rpx;
+  margin-top: 8rpx;
+}
+
+/* 表格容器样式 - 满足设计要求：紫色边框、向外渐变（散射感）、圆角 */
+.table-container {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 20rpx;
+  padding: 4rpx; /* 用于边框渐变效果 */
+  background: linear-gradient(135deg, rgba(171, 71, 188, 0.9), rgba(106, 27, 154, 0.9));
+  box-shadow: 0 0 30rpx rgba(171, 71, 188, 0.6); /* 向外渐变，散射感 */
+}
+
+.table-inner {
+  background-color: #FFFFFF;
+  border-radius: 16rpx;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* 表格头部 - 现代科技感 */
+.table-header {
+  display: flex;
+  flex-direction: row;
+  background-color: rgba(243, 229, 245, 0.3);
+  border-bottom: 2rpx solid rgba(171, 71, 188, 0.3); /* 现代科技感分割线 */
+  padding: 24rpx 10rpx;
+}
+
+/* 表头颜色：必须全部是紫色 */
+.th {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #6a1b9a !important; /* 紫色 */
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 表格行 */
+.table-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* 现代科技感细分割线 */
+  padding: 24rpx 10rpx;
+  transition: background-color 0.3s;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+/* 单元格样式 - 黑色 */
+.td {
+  font-size: 24rpx;
+  color: #333333; /* 黑色 */
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  word-break: break-all;
+}
+
+/* 列宽分配 - 适应三列 */
+.col-model {
+  flex: 4;
+  font-weight: 500;
+}
+
+.col-series {
+  flex: 3;
+}
+
+.col-company {
+  flex: 3;
+}
+
+/* 状态样式 */
+.loading-state, .empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80rpx 0;
+}
+
+.loading-text, .empty-text {
+  font-size: 28rpx;
+  color: #999999;
+}

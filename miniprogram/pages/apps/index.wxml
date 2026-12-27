@@ -1,0 +1,37 @@
+<scroll-view class="container" scroll-y="true">
+  <view class="header">
+    <text class="title">AI各应用汇总</text>
+    <text class="subtitle">了解最新AI应用，走在科技前沿</text>
+  </view>
+
+  <view class="table-container">
+    <view class="table-inner">
+      <view class="table-header">
+        <text class="th col-name">应用名称</text>
+        <text class="th col-icon">图标</text>
+        <text class="th col-usage">使用方式</text>
+      </view>
+      
+      <block wx:if="{{loading}}">
+        <view class="loading-state">
+          <text class="loading-text">加载中...</text>
+        </view>
+      </block>
+      
+      <block wx:else>
+        <block wx:for="{{appList}}" wx:key="id">
+          <view class="table-row">
+            <text class="td col-name">{{item['应用名称']}}</text>
+            <view class="td col-icon">
+              <image class="app-icon" src="{{item['图标']}}" mode="aspectFit"></image>
+            </view>
+            <text class="td col-usage">{{item['使用方式']}}</text>
+          </view>
+        </block>
+        <view wx:if="{{appList.length === 0}}" class="empty-state">
+          <text class="empty-text">暂无数据</text>
+        </view>
+      </block>
+    </view>
+  </view>
+</scroll-view>

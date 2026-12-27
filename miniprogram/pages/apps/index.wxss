@@ -1,0 +1,133 @@
+/* 页面基础背景 */
+page {
+  background-color: #FFFFFF;
+  height: 100%;
+}
+
+.container {
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  padding: 40rpx 30rpx;
+}
+
+/* 头部样式 */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 50rpx;
+  margin-top: 20rpx;
+}
+
+.title {
+  font-size: 48rpx;
+  font-weight: 800;
+  color: #6a1b9a; /* 深紫色 */
+  background: -webkit-linear-gradient(45deg, #6a1b9a, #ab47bc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12rpx;
+  letter-spacing: 4rpx;
+}
+
+.subtitle {
+  font-size: 24rpx;
+  color: #9e9e9e;
+  letter-spacing: 2rpx;
+}
+
+/* 表格容器样式 - 满足设计要求：紫色边框、向外渐变（散射感）、圆角 */
+.table-container {
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 20rpx;
+  padding: 2rpx; /* 用于边框渐变效果 */
+  background: linear-gradient(135deg, rgba(171, 71, 188, 0.8), rgba(106, 27, 154, 0.8));
+  box-shadow: 0 0 25rpx rgba(171, 71, 188, 0.4);
+}
+
+.table-inner {
+  background-color: #FFFFFF;
+  border-radius: 18rpx;
+  width: 100%;
+  overflow: hidden;
+}
+
+/* 表格头部 */
+.table-header {
+  display: flex;
+  flex-direction: row;
+  background-color: rgba(243, 229, 245, 0.5); /* 极淡的紫色背景 */
+  border-bottom: 2rpx solid rgba(171, 71, 188, 0.2); /* 现代科技感分割线 */
+  padding: 24rpx 10rpx;
+}
+
+.th {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #4a148c;
+  text-align: center;
+}
+
+/* 表格行 */
+.table-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  border-bottom: 2rpx solid rgba(0, 0, 0, 0.04);
+  padding: 24rpx 10rpx;
+  transition: background-color 0.3s;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+/* 单元格样式 */
+.td {
+  font-size: 26rpx;
+  color: #333333;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 列宽分配 */
+.col-name {
+  flex: 3;
+  font-weight: 500;
+}
+
+.col-icon {
+  flex: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.col-usage {
+  flex: 4;
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.app-icon {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 12rpx;
+}
+
+/* 状态样式 */
+.loading-state, .empty-state {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80rpx 0;
+}
+
+.loading-text, .empty-text {
+  font-size: 28rpx;
+  color: #999999;
+}

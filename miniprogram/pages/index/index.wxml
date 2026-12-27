@@ -1,0 +1,48 @@
+<view class="container {{showLoginModal ? 'modal-open' : ''}}">
+  <!-- Top Left User Info -->
+  <view class="user-info" bindtap="handleUserClick">
+    <image class="user-avatar" src="{{isLoggedIn && userInfo.avatarUrl ? userInfo.avatarUrl : '../../images/用户logo.svg'}}" mode="aspectFill"></image>
+    <text class="user-name">{{isLoggedIn ? (userInfo.nickName || '微信用户') : '未登录'}}</text>
+  </view>
+
+  <view class="header">
+    <image class="logo" src="../../images/logo.png" mode="aspectFit"></image>
+    <text class="title">零与一之间</text>
+  </view>
+  
+  <view class="content">
+    <view class="menu-btn primary" bindtap="goToApps">
+      <text class="btn-text">AI各应用汇总</text>
+      <text class="btn-sub">App总览</text>
+    </view>
+    
+    <view class="menu-btn secondary" bindtap="goToModels">
+      <text class="btn-text">AI底层大模型汇总</text>
+      <text class="btn-sub">了解AI底层模型</text>
+    </view>
+  </view>
+
+  <view class="footer">
+    <text class="update-time">更新时间：2026年8月</text>
+  </view>
+</view>
+
+<!-- Login Modal -->
+<view class="modal-overlay" wx:if="{{showLoginModal}}" bindtap="closeModal">
+  <view class="modal-content" catchtap="preventClose">
+    <view class="modal-header">
+      <image class="modal-logo" src="../../images/零与一之间品牌logo.svg" mode="aspectFit"></image>
+    </view>
+    
+    <view class="modal-body">
+      <text class="modal-title">零与一之间·跟上AI时代脚步</text>
+      
+      <button class="login-btn" bindtap="onWechatLogin">一键快捷登录</button>
+      
+      <view class="agreement-container">
+        <radio class="agreement-radio" checked="{{agreementChecked}}" bindtap="toggleAgreement" color="#07c160"></radio>
+        <text class="agreement-text">我已阅读用户协议并同意协议内容</text>
+      </view>
+    </view>
+  </view>
+</view>

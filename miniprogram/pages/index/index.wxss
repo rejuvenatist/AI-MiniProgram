@@ -1,0 +1,233 @@
+page {
+  background-color: #FFFFFF;
+  height: 100%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  padding: 40rpx 40rpx 60rpx 40rpx;
+  min-height: 100vh;
+  background-color: #FFFFFF;
+}
+
+.header {
+  margin-top: 100rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 80rpx;
+  animation: fadeIn 1s ease-out;
+}
+
+.logo {
+  width: 240rpx;
+  height: 240rpx;
+  border-radius: 40rpx;
+  box-shadow: 0 10rpx 30rpx rgba(128, 0, 128, 0.15);
+  margin-bottom: 40rpx;
+  background-color: #FFFFFF;
+}
+
+.title {
+  font-size: 52rpx;
+  font-weight: bold;
+  color: #333333;
+  letter-spacing: 4rpx;
+  text-shadow: 0 4rpx 12rpx rgba(128, 0, 128, 0.1);
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 40rpx;
+  padding: 0 20rpx;
+  box-sizing: border-box;
+  animation: slideUp 0.8s ease-out;
+}
+
+.menu-btn {
+  width: 100%;
+  padding: 50rpx 40rpx;
+  border-radius: 32rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 12rpx 32rpx rgba(138, 43, 226, 0.2);
+  transition: all 0.3s ease;
+}
+
+.menu-btn:active {
+  transform: scale(0.96);
+  box-shadow: 0 4rpx 12rpx rgba(138, 43, 226, 0.1);
+}
+
+/* 两个按钮保持完全一致的紫色渐变 */
+.primary, .secondary {
+  background: linear-gradient(135deg, #9b51e0, #6f42c1);
+}
+
+.btn-text {
+  font-size: 40rpx;
+  font-weight: 600;
+  color: #FFFFFF;
+  margin-bottom: 12rpx;
+  z-index: 1;
+}
+
+.btn-sub {
+  font-size: 26rpx;
+  color: rgba(255, 255, 255, 0.85);
+  z-index: 1;
+}
+
+/* 底部时间样式 - 淡灰色居中 */
+.footer {
+  margin-top: auto;
+  padding-top: 40rpx;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.update-time {
+  font-size: 24rpx;
+  color: #B0B0B0; /* 淡灰色 */
+  letter-spacing: 1rpx;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(40rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- User Info Top Left --- */
+.user-info {
+  position: absolute;
+  top: 40rpx;
+  left: 40rpx;
+  display: flex;
+  align-items: center;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8rpx 20rpx 8rpx 8rpx;
+  border-radius: 40rpx;
+  box-shadow: 0 4rpx 12rpx rgba(0, 0, 0, 0.05);
+}
+
+.user-avatar {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 30rpx;
+  background-color: #f0f0f0;
+  margin-right: 12rpx;
+}
+
+.user-name {
+  font-size: 28rpx;
+  color: #333333;
+  font-weight: 500;
+}
+
+/* --- Login Modal --- */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.modal-content {
+  background: #FFFFFF;
+  border-top-left-radius: 40rpx;
+  border-top-right-radius: 40rpx;
+  padding: 60rpx 40rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: slideUp 0.3s ease-out;
+}
+
+.modal-header {
+  margin-bottom: 40rpx;
+}
+
+.modal-logo {
+  width: 140rpx;
+  height: 140rpx;
+  border-radius: 30rpx;
+  box-shadow: 0 8rpx 24rpx rgba(138, 43, 226, 0.2);
+}
+
+.modal-body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.modal-title {
+  font-size: 32rpx;
+  color: #000000;
+  font-weight: normal;
+  margin-bottom: 60rpx;
+}
+
+.login-btn {
+  width: 90%;
+  background-color: #07c160;
+  color: #FFFFFF;
+  font-size: 36rpx;
+  font-weight: bold;
+  padding: 24rpx 0;
+  border-radius: 48rpx;
+  margin-bottom: 40rpx;
+  line-height: 1.5;
+  box-shadow: 0 8rpx 20rpx rgba(7, 193, 96, 0.3);
+}
+
+.login-btn:active {
+  background-color: #06ad56;
+  transform: scale(0.98);
+}
+
+.agreement-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  color: #666666;
+}
+
+.agreement-radio {
+  transform: scale(0.7);
+  margin-right: 8rpx;
+}
+
+.agreement-text {
+  color: #888888;
+}
+
+/* Prevent scrolling when modal is open */
+.modal-open {
+  overflow: hidden;
+}
