@@ -14,7 +14,7 @@ App({
 
   onLaunch: function () {
     // 初始化微信云开发（云托管依赖此初始化）
-    if (wx.cloud) {
+    if (wx.cloud && this.globalData.cloudEnvId) {
       wx.cloud.init({
         env: this.globalData.cloudEnvId,
         traceUser: true

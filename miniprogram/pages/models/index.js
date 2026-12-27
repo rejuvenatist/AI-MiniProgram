@@ -10,14 +10,22 @@ Page({
 
   fetchModelsData: function() {
     this.setData({ loading: true });
-    
+
+    const app = getApp();
+    const { supabaseUrl, supabaseAnonKey } = app.globalData;
+    if (!supabaseUrl || !supabaseAnonKey) {
+      this.setData({ loading: false });
+      wx.showToast({ title: 'Supabase is not configured', icon: 'none' });
+      return;
+    }
+
     // 微信小程序中直接使用 wx.request 调用 Supabase REST API
     wx.request({
-      url: 'https://anozkmbrewezcjsoikjg.supabase.co/rest/v1/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%93?select=*',
+      url: `${supabaseUrl}/rest/v1/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E5%BA%93?select=*`,
       method: 'GET',
       header: {
-        'apikey': 'sb_publishable_XsqoqafxhGlyh6Uev6pVIg_B58mv7sz',
-        'Authorization': 'Bearer sb_publishable_XsqoqafxhGlyh6Uev6pVIg_B58mv7sz',
+        'apikey': supabaseAnonKey,
+        'Authorization': `Bearer ${supabaseAnonKey}`,
         'Content-Type': 'application/json'
       },
       success: (res) => {
